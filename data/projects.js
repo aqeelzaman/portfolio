@@ -38,7 +38,7 @@ window.PORTFOLIO = {
     // Each string becomes its own paragraph.
     bio: [
       "I'm a current graduate student at Northeastern University. I'm a designer and video editor with a focus on posters, motion graphics, and campaign work for Social Media. I enjoy creating visually compelling content that communicates effectively and engages audiences.",
-      "I primarily work with Adobe Creative Suite, and I have experience collaborating with diverse teams on various projects. Main tools include Photoshop, Illustrator, After Effects, and Premiere Pro."
+      "I primarily work with Adobe Creative Suite, and I have experience collaborating with diverse teams on various projects. Main tools include Photoshop, Illustrator, After Effects, and Premiere Pro.",
       "I also shoot videos and photos for Social Media, work with multi-crew projects, and also have experience with content writing and stage presence."
     ],
     links: [
