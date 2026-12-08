@@ -39,12 +39,14 @@ window.PORTFOLIO = {
     bio: [
       "I'm a current graduate student at Northeastern University. I'm a designer and video editor with a focus on posters, motion graphics, and campaign work for Social Media. I enjoy creating visually compelling content that communicates effectively and engages audiences.",
       "I primarily work with Adobe Creative Suite, and I have experience collaborating with diverse teams on various projects. Main tools include Photoshop, Illustrator, After Effects, and Premiere Pro."
+      "I also shoot videos and photos for Social Media, work with multi-crew projects, and also have experience with content writing and stage presence."
     ],
     links: [
       //{ label: "Instagram", url: "https://instagram.com/yourhandle", icon: "instagram" },
       //{ label: "YouTube",   url: "https://youtube.com/@yourhandle",  icon: "youtube" },
       { label: "LinkedIn",  url: "https://linkedin.com/in/aqeel-zaman", icon: "linkedin" },
-      { label: "Email",     url: "aqeelzaman8@gmail.com", icon: "mail" }
+      { label: "Email",     url: "aqeelzaman8@gmail.com", icon: "mail" },
+      { label: "Resume",    url: "https://drive.google.com/file/d/1HKsod4dzFSGHRIYM2K3LDVatWbh2llyi/view?usp=sharing", icon: "link"},
     ]
   },
 
@@ -68,7 +70,7 @@ window.PORTFOLIO = {
   favorites: {
     title: "My Personal Favorites",
     description: "Some of my work which I consider my best, across different teams and projects.",
-    ids: ["travel-reel-04", "travel-reel-09", "travel-reel-12", "film-society-witcher", "film-society-induction-2021", "infotainment-mockup"],
+    ids: ["travel-reel-04", "travel-reel-12", "travel-reel-14", "film-society-witcher", "film-society-induction-2021", "infotainment-mockup"],
   },
 
   /* ── 4. Teams, in your folder order 1–10 ────────────────────────────── */
@@ -245,6 +247,17 @@ window.PORTFOLIO = {
           media: [
             { type: "video", src: "assets/teams/travel-reels/15.mp4",
               poster: "assets/teams/travel-reels/15-poster.jpg" },
+          ],
+          links: []
+        },
+        {
+          id: "travel-reel-16",
+          title: "Halloween '26",
+          description: "Caught up with friends this Halloween. Everyone brought their A-game with their costumes!",
+          tags: ["Reel", "Video", "Party", "Halloween", "Holiday"],
+          media: [
+            { type: "video", src: "assets/teams/travel-reels/16.mp4",
+              poster: "assets/teams/travel-reels/16-poster.jpg" },
           ],
           links: []
         },
